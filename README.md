@@ -73,6 +73,29 @@ REST APIs, CRUD operations, and object-oriented programming.
 
 ## 🚀 Projects
 
+
+### 📅 Conference & Event Delegation Management System
+
+**Tech Stack:** Java 21, Spring Framework, Spring MVC, Hibernate, JPA, MySQL, REST APIs, JSP, JavaScript, Bootstrap, MapStruct, Apache POI, Maven
+
+- Developed a multi-tenant event management application with separate administrator and company modules.
+- Implemented company registration, administrator approval and rejection workflows, email-based OTP authentication and session management.
+- Developed individual and bulk delegate registration using Apache POI, with duplicate prevention and server-side validation.
+- Implemented complete event lifecycle management supporting physical, virtual and hybrid events with mandatory and optional participation.
+- Developed delegate assignment and capacity management using transaction management and pessimistic locking to prevent overbooking.
+- Implemented secure token-based email invitations, participation confirmation, invitation acceptance and rejection workflows.
+- Developed attendance management with participant check-in timestamps, attendance tracking and statistical reports.
+- Implemented REST APIs with dynamic search, filtering, pagination and company-specific resource ownership validation.
+- Applied layered architecture using Controller, Service, Repository, DTO, Entity and Mapper classes.
+- Used MapStruct for compile-time object mapping and centralized exception handling for consistent API responses.
+- Developed responsive user interfaces using JSP, Bootstrap, JavaScript and asynchronous API communication.
+- Externalized database and SMTP credentials using environment variables to prevent sensitive information exposure.
+- Used Maven for dependency management and Git/GitHub for version control.
+
+**GitHub Repository:** [Conference & Event Delegation Management System](https://github.com/kalmesh15/conference-event-delegation-system)
+
+---
+
 ### 🔧 Common Module Project
 
 **Tech Stack:** Java, Spring Framework, Spring MVC, Hibernate, JPA, MySQL, JSP
@@ -105,18 +128,6 @@ REST APIs, CRUD operations, and object-oriented programming.
 
 ---
 
-### 🍕 Pizza App Management System
-
-**Tech Stack:** Java, Servlets, JSP, Hibernate, JPA, MySQL
-
-- Developed a web-based pizza management application.
-- Implemented CRUD operations for pizza management.
-- Added filtering based on pizza price, name and category.
-- Integrated Hibernate/JPA with MySQL for persistent data storage.
-- Implemented entity relationships between pizzas, employees and preparation records.
-- Applied layered architecture using Servlet, Service, DAO, DTO and Entity classes.
-
----
 
 
 
