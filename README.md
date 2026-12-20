@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Kalmesh Dyamannavar
+# 👋 Hi, I'm Kalmesh Mallappa Dyamannavar
 
 ### ☕ Java Developer | Backend & Full Stack Development
 
@@ -6,7 +6,7 @@ I'm a Java developer focused on building practical web applications and
 backend systems using Java and the Spring ecosystem.
 
 I enjoy developing applications with clean architecture, database integration,
-REST APIs, CRUD operations, and object-oriented programming.
+REST APIs and object-oriented programming.
 
 ---
 
