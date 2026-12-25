@@ -150,6 +150,7 @@ REST APIs and object-oriented programming.
 - Spring Data JPA
 - Hibernate
 - Spring Security
+- JWT
 
 ### 🔧 Backend
 
