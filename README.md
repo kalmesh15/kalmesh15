@@ -164,7 +164,7 @@ REST APIs and object-oriented programming.
 - HTML
 - CSS
 - JavaScript
-- React.js(Basic)
+- React.js
 
 ---
 
